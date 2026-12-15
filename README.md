@@ -1,34 +1,23 @@
-<h1 align="center">Hi 👋, I'm Octavio Serrago</h1>
-<h3 align= "center">IT Analyst and Software Developer Student</h3>
-<h4 align="center">An enthusiast for implementing information technology in almost everything ☕️</h4>
+![Octavio Serrago · Software Developer](./profile.svg)
 
-- 🌍  I'm based in BA, Argentina
-- ✉️ How to reach me **octavioserrago.dev@gmail.com**
+I build web applications and study Systems Analysis at Escuela Da Vinci in Buenos Aires, Argentina. At Marmolería Verona, I built a tool that replaced spreadsheets for tracking production orders, technical drawings and inventory.
 
- ### Socials  
- <p align="left" mb-2> <a href="https://www.github.com/octavioserrago" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/octavio-serrago-44b955246/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+[LinkedIn](https://www.linkedin.com/in/octavio-serrago-44b955246/) · [Email](mailto:octavioserrago.dev@gmail.com) · [Résumé (PDF)](https://github.com/octavioserrago/serrago-octavio-cv/blob/main/public/serrago-octavio-cv.pdf)
 
-### Skills  
+## Selected work
 
-<p align="left"> 
-  <a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-  <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" height="36" alt="Swift" /></a>
-  <a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a> 
-</p>
+- **[Marmolería Verona](https://marmoleriaverona.com.ar)** — I redesigned the company website with Astro and Tailwind CSS.
+- **[Android nutrition app](https://github.com/octavioserrago/final-am-acn4b-bufi_elian-serrago_octavio)** — I co-developed a Java app that lets people browse, search and add foods to a list.
+- **[Interactive résumé](https://github.com/octavioserrago/serrago-octavio-cv)** — I built my résumé in Astro with English and Spanish versions and a downloadable PDF.
 
+## Toolbox
 
+**Backend**　 `Java` `PHP` `Laravel` `MySQL`  
+**Frontend**　`JavaScript` `Astro` `Tailwind CSS` `Bootstrap`  
+**Mobile**　　 `Android` `Swift`
 
+## GitHub activity
 
-
-## Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/octavioserrago"><img src="https://github-readme-streak-stats.herokuapp.com/?user=octavioserrago&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-<br>
-<a href="https://github.com/octavioserrago" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=octavioserrago&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<!-- activity:start -->
+[Contribution history](https://github.com/octavioserrago#year-list-container) · [Public repositories](https://github.com/octavioserrago?tab=repositories)
+<!-- activity:end -->
