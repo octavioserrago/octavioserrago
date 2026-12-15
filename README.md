@@ -19,5 +19,13 @@ I build web applications and study Systems Analysis at Escuela Da Vinci in Bueno
 ## GitHub activity
 
 <!-- activity:start -->
-[Contribution history](https://github.com/octavioserrago#year-list-container) · [Public repositories](https://github.com/octavioserrago?tab=repositories)
+**Past 12 months** · [Contribution history](https://github.com/octavioserrago#year-list-container)
+
+| Contributions | Active days | Pull requests | Reviews |
+| ---: | ---: | ---: | ---: |
+| 3 | 2 | 0 | 0 |
+
+**Top languages by code size** · Astro · Java · JavaScript
+
+[Public repositories](https://github.com/octavioserrago?tab=repositories) · Forks excluded from language stats
 <!-- activity:end -->
